@@ -27,7 +27,7 @@ Date: ${form.date}
 Message: ${form.message}`;
 
     const whatsappURL =
-      `https://wa.me/919876543210?text=${encodeURIComponent(text)}`;
+      `https://wa.me/919099474140?text=${encodeURIComponent(text)}`;
 
     window.open(whatsappURL, '_blank');
   };

@@ -23,9 +23,9 @@ function Footer() {
 
           <div className="col-md-4">
             <h5>Contact Us</h5>
-            <p><i className="bi bi-telephone"></i> +91 98765 43210</p>
+            <p><i className="bi bi-telephone"></i> +91 90994 74140</p>
             <p><i className="bi bi-envelope"></i> dreambeauty@example.com</p>
-            <p><i className="bi bi-geo-alt"></i> Ahmedabad, Gujarat</p>
+            <p><i className="bi bi-geo-alt"></i> Vadodara, Gujarat</p>
           </div>
         </div>
         <hr />
